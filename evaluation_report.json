@@ -1,0 +1,269 @@
+{
+  "total_questions": 15,
+  "results": [
+    {
+      "question": "How many days of annual leave do full-time employees get per year?",
+      "answer": "Full-time employees get 15 days of annual leave per year.",
+      "routed_namespace": "hr",
+      "source_documents_used": [
+        {
+          "source_filename": "hr_policy.txt",
+          "namespace": "hr",
+          "doc_type": "hr_policy",
+          "chunk_index": 0,
+          "score": 0.625268936,
+          "id": "hr-policy-chunk-0000"
+        }
+      ]
+    },
+    {
+      "question": "How many days per week can employees work remotely?",
+      "answer": "Employees can work remotely up to 3 days per week after completing their 6-month probationary period.",
+      "routed_namespace": "hr",
+      "source_documents_used": [
+        {
+          "source_filename": "hr_policy.txt",
+          "namespace": "hr",
+          "doc_type": "hr_policy",
+          "chunk_index": 2,
+          "score": 0.736588478,
+          "id": "hr-policy-chunk-0002"
+        },
+        {
+          "source_filename": "hr_policy.txt",
+          "namespace": "hr",
+          "doc_type": "hr_policy",
+          "chunk_index": 5,
+          "score": 0.306200027,
+          "id": "hr-policy-chunk-0005"
+        }
+      ]
+    },
+    {
+      "question": "How does the 401k matching work?",
+      "answer": "ACME matches 100% of employee 401(k) contributions up to 5% of base salary, with the company match vesting over 3 years (33% per year).",
+      "routed_namespace": "hr",
+      "source_documents_used": [
+        {
+          "source_filename": "hr_policy.txt",
+          "namespace": "hr",
+          "doc_type": "hr_policy",
+          "chunk_index": 5,
+          "score": 0.376336098,
+          "id": "hr-policy-chunk-0005"
+        }
+      ]
+    },
+    {
+      "question": "What happens after two consecutive \"Below Expectations\" ratings?",
+      "answer": "After two consecutive \"Below Expectations\" ratings, an employee will enter a Performance Improvement Plan (PIP).",
+      "routed_namespace": "hr",
+      "source_documents_used": [
+        {
+          "source_filename": "hr_policy.txt",
+          "namespace": "hr",
+          "doc_type": "hr_policy",
+          "chunk_index": 4,
+          "score": 0.172785759,
+          "id": "hr-policy-chunk-0004"
+        }
+      ]
+    },
+    {
+      "question": "How do I authenticate with the ACME API?",
+      "answer": "To authenticate with the ACME API, you need to obtain an access token by making a POST request to https://api.acme.com/oauth/token with your CLIENT_ID and CLIENT_SECRET. The response will return an access_token that you can use in the Authorization header of your API requests: Authorization: Bearer <your_access_token>.",
+      "routed_namespace": "technical",
+      "source_documents_used": [
+        {
+          "source_filename": "technical_manual.txt",
+          "namespace": "technical",
+          "doc_type": "technical_manual",
+          "chunk_index": 0,
+          "score": 0.790519714,
+          "id": "technical-manual-chunk-0000"
+        },
+        {
+          "source_filename": "technical_manual.txt",
+          "namespace": "technical",
+          "doc_type": "technical_manual",
+          "chunk_index": 7,
+          "score": 0.583899498,
+          "id": "technical-manual-chunk-0007"
+        },
+        {
+          "source_filename": "technical_manual.txt",
+          "namespace": "technical",
+          "doc_type": "technical_manual",
+          "chunk_index": 2,
+          "score": 0.335396737,
+          "id": "technical-manual-chunk-0002"
+        }
+      ]
+    },
+    {
+      "question": "What is the rate limit for the standard tier?",
+      "answer": "The rate limit for the standard tier is 100 requests per minute per API key.",
+      "routed_namespace": "technical",
+      "source_documents_used": [
+        {
+          "source_filename": "technical_manual.txt",
+          "namespace": "technical",
+          "doc_type": "technical_manual",
+          "chunk_index": 1,
+          "score": 0.415100127,
+          "id": "technical-manual-chunk-0001"
+        }
+      ]
+    },
+    {
+      "question": "What is the difference between a 401 and a 403 error?",
+      "answer": "The difference between a 401 and a 403 error is that a 401 error occurs when a Bearer token is missing or invalid, while a 403 error occurs when the token is valid but the application has insufficient permissions for the requested resource.",
+      "routed_namespace": "technical",
+      "source_documents_used": [
+        {
+          "source_filename": "technical_manual.txt",
+          "namespace": "technical",
+          "doc_type": "technical_manual",
+          "chunk_index": 2,
+          "score": 0.408485353,
+          "id": "technical-manual-chunk-0002"
+        }
+      ]
+    },
+    {
+      "question": "How long must employee personal data be retained?",
+      "answer": "Employee personal data must be retained for 3 years after the end of employment.",
+      "routed_namespace": "compliance",
+      "source_documents_used": [
+        {
+          "source_filename": "compliance_manual.txt",
+          "namespace": "compliance",
+          "doc_type": "compliance_manual",
+          "chunk_index": 0,
+          "score": 0.611911774,
+          "id": "compliance-manual-chunk-0000"
+        }
+      ]
+    },
+    {
+      "question": "Within how many hours must a GDPR breach be reported?",
+      "answer": "A GDPR breach must be reported within 72 hours.",
+      "routed_namespace": "compliance",
+      "source_documents_used": [
+        {
+          "source_filename": "compliance_manual.txt",
+          "namespace": "compliance",
+          "doc_type": "compliance_manual",
+          "chunk_index": 4,
+          "score": 0.667898118,
+          "id": "compliance-manual-chunk-0004"
+        }
+      ]
+    },
+    {
+      "question": "What steps are involved in approving a new vendor?",
+      "answer": "The steps involved in approving a new vendor are: \n1. Business owner submits a Vendor Request Form \n2. Procurement reviews commercial terms and pricing \n3. Security team conducts a security assessment \n4. Legal reviews data processing agreements and contract terms \n5. DPO reviews and approves DPA (if applicable) \n6. CISO signs off on vendors classified as \"Critical\" or \"High\" risk \n7. Vendor is onboarded and added to the Approved Vendor Registry.",
+      "routed_namespace": "general",
+      "source_documents_used": [
+        {
+          "source_filename": "compliance_manual.txt",
+          "namespace": "compliance",
+          "doc_type": "compliance_manual",
+          "chunk_index": 5,
+          "score": 0.595509529,
+          "id": "compliance-manual-chunk-0005"
+        },
+        {
+          "source_filename": "compliance_manual.txt",
+          "namespace": "compliance",
+          "doc_type": "compliance_manual",
+          "chunk_index": 4,
+          "score": 0.264386177,
+          "id": "compliance-manual-chunk-0004"
+        }
+      ]
+    },
+    {
+      "question": "How do remote work and security policies interact?",
+      "answer": "Remote work is not explicitly mentioned in the provided context, but security policies are outlined to mitigate potential risks associated with remote work, such as requiring Multi-Factor Authentication, encryption, and least privilege access.",
+      "routed_namespace": "compliance",
+      "source_documents_used": [
+        {
+          "source_filename": "compliance_manual.txt",
+          "namespace": "compliance",
+          "doc_type": "compliance_manual",
+          "chunk_index": 7,
+          "score": 0.36809063,
+          "id": "compliance-manual-chunk-0007"
+        },
+        {
+          "source_filename": "compliance_manual.txt",
+          "namespace": "compliance",
+          "doc_type": "compliance_manual",
+          "chunk_index": 2,
+          "score": 0.326221466,
+          "id": "compliance-manual-chunk-0002"
+        },
+        {
+          "source_filename": "compliance_manual.txt",
+          "namespace": "compliance",
+          "doc_type": "compliance_manual",
+          "chunk_index": 3,
+          "score": 0.32314682,
+          "id": "compliance-manual-chunk-0003"
+        }
+      ]
+    },
+    {
+      "question": "What is the company stock price today?",
+      "answer": "I couldn't find a definitive answer in the knowledge base. The question may be out of scope or not covered in the available documents.",
+      "routed_namespace": "general",
+      "source_documents_used": []
+    },
+    {
+      "question": "Tell me about policies.",
+      "answer": "Policies at ACME Corporation include: \n1. Acceptable Use Policy: governing the use of corporate systems, allowing limited personal use, and prohibiting certain activities.\n2. Data Privacy and GDPR Compliance Policy: ensuring compliance with data protection laws, including data retention schedules, data subject rights, data processing basis, and cross-border data transfers.",
+      "routed_namespace": "general",
+      "source_documents_used": [
+        {
+          "source_filename": "compliance_manual.txt",
+          "namespace": "compliance",
+          "doc_type": "compliance_manual",
+          "chunk_index": 7,
+          "score": 0.418245316,
+          "id": "compliance-manual-chunk-0007"
+        },
+        {
+          "source_filename": "compliance_manual.txt",
+          "namespace": "compliance",
+          "doc_type": "compliance_manual",
+          "chunk_index": 0,
+          "score": 0.27765274,
+          "id": "compliance-manual-chunk-0000"
+        },
+        {
+          "source_filename": "compliance_manual.txt",
+          "namespace": "compliance",
+          "doc_type": "compliance_manual",
+          "chunk_index": 1,
+          "score": 0.255907983,
+          "id": "compliance-manual-chunk-0001"
+        }
+      ]
+    },
+    {
+      "question": "What is the API uptime SLA and how does that relate to incident response?",
+      "answer": "",
+      "routed_namespace": "",
+      "source_documents_used": [],
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01ktfxf7d2fe09j12j3wvkqdse` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99956, Requested 256. Please try again in 3m3.168s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    },
+    {
+      "question": "What is the IRS contribution limit for 401k?",
+      "answer": "",
+      "routed_namespace": "",
+      "source_documents_used": [],
+      "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01ktfxf7d2fe09j12j3wvkqdse` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99956, Requested 224. Please try again in 2m35.519999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  ]
+}

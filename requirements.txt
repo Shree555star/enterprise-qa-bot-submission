@@ -1,0 +1,7 @@
+# Ingestion dependencies for the Enterprise Q&A Bot.
+pinecone
+sentence-transformers
+python-dotenv
+groq
+langgraph
+streamlit
